@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import CardPizza from "../components/CardPizza";
+import { pizzas } from "./pizzas";
 
 const Home = () => {
   return (
